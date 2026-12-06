@@ -1,6 +1,6 @@
 \documentclass{resume}
 
-\usepackage[left=0.75in,top=0.6in,right=0.75in,bottom=0.6in]{geometry}
+\usepackage[left=0.75in,top=0.45in,right=0.75in,bottom=0.45in]{geometry}
 \usepackage[hidelinks]{hyperref}
 \usepackage{color}
 \usepackage{mathptmx}
@@ -24,48 +24,53 @@
 
 \begin{document}
 \begin{rSection}{Education}
-\begin{rSubsection}{University of Michigan}{, Ann Arbor, MI \hfill {Sep 2022 - Sep 2027}}
-	PhD Candidate specializing in MRI sequence programming and iterative reconstruction methods, with applications to accelerating functional MRI.
+\begin{rSubsection}{University of Michigan}{, Ann Arbor, MI \hfill {Sep 2022 - Dec 2027 (expected)}}
+	\item{\textbf{Program}: PhD, Biomedical Engineering} \hfill{\textbf{GPA}: 3.65/4.00}
 \end{rSubsection}
 \begin{rSubsection}{University of Michigan}{, Ann Arbor, MI \hfill {Sep 2022 - Aug 2024}}
-	\item \textbf{Program}: MS, Biomedical Engineering (Imaging and Ultrasonics) \hfill{\textbf{GPA}: 3.65/4.00}
-    \item{\textbf{Relevant Coursework}: Linear Algebra, Optimization, Probability, Machine Learning, Image Processing, Medical Imaging Systems}
+	\item{\textbf{Program}: MS, Biomedical Engineering (Imaging and Ultrasonics)} \hfill{\textbf{GPA}: 3.62/4.00}
 \end{rSubsection}
 \begin{rSubsection}{University of Michigan}{, Ann Arbor, MI \hfill {Sep 2018 - May 2022}}
 	\item{\textbf{Program}: BS, Neuroscience major, Electrical Engineering minor} \hfill{\textbf{GPA}: 3.78/4.00}
-    \item{\textbf{Relevant Coursework}: Digital Signal Processing, Electrical Biophysics, Embedded Control Systems, Sensing and ML for Neural Interfaces}
 \end{rSubsection}
 \end{rSection}
 
-\begin{rSection}{Research Experience}
-    \begin{rSubsection}{Functional MRI Lab}{, University of Michigan \hfill {Sep 2022 - Present}}
+\begin{rSection}{Skills}
+    \textbf{Math \& Engineering}: Signal/Image/Video Processing, Inverse Problems, Optimization, Probability, Statistics, Machine Learning\\
+    \textbf{Programming}: Python/PyTorch, Julia, MATLAB, CUDA, Git/GitHub, Claude Code\\
+    \textbf{Languages}: English, Cantonese, Mandarin Chinese, Japanese (conversational)
+\end{rSection}
+
+\begin{rSection}{Experience}
+    \begin{rSubsection}{Functional MRI Lab}{, University of Michigan, Ann Arbor, MI \hfill {Sep 2022 - Present}}
     	\item {Graduate Student Research Assistant \hfill \textit{Advisors: Dr. Jon-Fredrik Nielsen, Dr. Douglas Noll}}
     	\begin{rSubsubsection}
             \item Accelerated fMRI data acquisition by $10\times$ by developing a novel 3D-EPI sequence with Poisson-disc random sampling, increasing resolution for functional neuroimaging studies.
-            \item Simultaneously reconstructed 100 GB+ fMRI datasets on HPCs using a custom 4D iterative optimization algorithm written in Julia and Python, which models low-rank signal structures on multiple scales to improve accuracy of functional activation maps.
-            \item Standardized cross-vendor research for 7+ international institutions (e.g., Harvard, Freiburg) by developing open-source Pulseq sequences, facilitating seamless, hardware-agnostic protocol sharing.
-            \item Authored 1 first-author manuscript (under review) and co-authored 1 journal article and 4 conference presentations at top-tier venues (e.g. IEEE, ISMRM), translating complex sequence design and reconstruction findings for the global imaging community.
+            \item Reconstructed 100 GB+ fMRI datasets on HPCs using a custom 4D iterative optimization algorithm written in Julia and Python, which models low-rank signal structures on multiple scales to improve accuracy of functional activation maps.
+            \item Standardized cross-vendor research for 7+ international institutions (e.g., Harvard, Freiburg) by developing open-source Pulseq sequences, facilitating hardware-agnostic protocol sharing.
+            \item Programmed sequences in Pulseq, primarily for GE scanners, with limited experience on Siemens scanners.
+            \item Authored 1 first-author manuscript (revision submitted) and co-authored 1 journal article and 4 conference presentations (e.g., IEEE, ISMRM).
     	\end{rSubsubsection}
 	\end{rSubsection}
 
-    \begin{rSubsection}{Bo Duan Lab}{, University of Michigan \hfill {Jul 2020 - May 2022}}
+    \begin{rSubsection}{Bo Duan Lab}{, University of Michigan, Ann Arbor, MI \hfill {Jul 2020 - May 2022}}
 	\item {Undergraduate Research Assistant \hfill \textit{Advisor: Dr. Bo Duan}}
 	\begin{rSubsubsection}
         \item Reduced manual data processing time by 90\% by using OpenCV to automate behavioral tracking in 30+ hours of footage and cell-counting for 200+ microscopy images.
-        \item Co-authored 1 journal article in \textit{Nature Communications}, characterizing a dedicated skin-to-brain neural circuit for cool sensation in mice.
+        \item Co-authored 1 journal article in \textit{Nature Communications} characterizing a dedicated skin-to-brain neural circuit for cool sensation in mice.
 	\end{rSubsubsection}
     \end{rSubsection}
 \end{rSection}
 
-\begin{rSection}{Technical Skills}
-    \textbf{Math \& Engineering}: Signal Processing, Inverse Problems, Optimization, Machine Learning\\
-    \textbf{Programming}: Julia, Python, PyTorch, MATLAB, GPU programming, Jupyter Notebooks, LaTeX, Git/GitHub\\
-    \textbf{Science}: Experimental Design, Academic Writing and Presentations
+\begin{rSection}{Submitted Manuscripts}
+	\begin{rRevision}
+	\item \textbf{R.T.L. Fung}, R.A. Lobos, J.A. Fessler, M. Zaitsev, D.C. Noll, J.-F. Nielsen.
+    "ArbEPI: 3D-EPI sequences from arbitrary 2D sampling masks, with multiscale low-rank reconstruction for fMRI.",
+    \textit{Magnetic Resonance in Medicine}, 1st revision submitted.
+	\end{rRevision}
 \end{rSection}
 
 \clearpage
-\printheader
-
 \begin{rSection}{Journal Publications}
 	\begin{rJournal}
 	\item R.A. Lobos, X. Wang, \textbf{R.T.L. Fung}, Y. He, D. Frey, D. Gupta, Z. Liu, J.A. Fessler, D.C. Noll.
@@ -78,14 +83,6 @@
     \textit{Nature Communications} (2025).
     \href{https://doi.org/10.1038/s41467-025-61562-y}{\underline{DOI}}.
 	\end{rJournal}
-\end{rSection}
-
-\begin{rSection}{Submitted Manuscripts}
-	\begin{rRevision}
-	\item \textbf{R.T.L. Fung}, R.A. Lobos, J.A. Fessler, M. Zaitsev, D.C. Noll, J.-F. Nielsen.
-    "ArbEPI: 3D-EPI sequences from arbitrary 2D sampling masks, with multiscale low-rank reconstruction for fMRI.",
-    \textit{Magnetic Resonance in Medicine}, 1st revision submitted.
-	\end{rRevision}
 \end{rSection}
 
 \begin{rSection}{Conference Posters}
@@ -108,6 +105,14 @@
 \end{rConference}
 \end{rSection}
 
+\begin{rSection}{Personal Projects}
+    \begin{rSubsubsection}
+        \item \textbf{Volleybot} (\href{https://github.com/rextlfung/volleybot}{github.com/rextlfung/volleybot}): Automatic volleyball video editing toolkit, built by me with help from Claude Code. Detects the ball with a YOLOv8 model fine-tuned on $\sim$500 labeled frames from 3 different gyms, beating a pretrained YOLOv8x baseline by +17pp detection rate while running $6\times$ faster. Segments rallies with a detection state machine refined by a frame-level live/dead classifier, and cuts them into a highlight reel with ffmpeg.
+        \item \textbf{ArborEats} (\href{https://github.com/rextlfung/ArborEats}{github.com/rextlfung/ArborEats}): Interactive map of Ann Arbor food and drink deals, built by me with help from Claude Code. Scrapes restaurant websites with Playwright, reads deal images with Tesseract OCR and a rule-based parser, and refreshes nightly through GitHub Actions.
+        \item \textbf{fMRI data compression} (ECE 553 Machine Learning, group project, 2024): Team applied a Video Compression Transformer to fMRI data. My part: data preparation, PyTorch data loader, train/test splits, activation analysis and adding image-quality metrics.
+    \end{rSubsubsection}
+\end{rSection}
+
 \begin{rSection}{Teaching Experience}
     \begin{rSubsection}{BME/ECE 516 Medical Imaging Systems}{, University of Michigan \hfill {Sep 2024 - Dec 2024}}
         \item[$\bullet$] Mentored 20-30 students to learn Medical Imaging Systems e.g. MRI, ultrasound, by guiding them through homework problems during weekly office hours and via Piazza, an online Q\&A forum.
@@ -117,14 +122,13 @@
 
 \begin{rSection}{Honors and Awards}
 	\begin{rSubsection}{James B. Angell Scholar}{, University of Michigan \hfill Mar 2021}
-        \item \textit{Students who achieve an “A” record (all grades of A+, A, or A-) for two or more consecutive terms}
+        \item \textit{Students who achieve an ``A'' record (all grades of A+, A, or A-) for two or more consecutive terms}
 	\end{rSubsection}
 \end{rSection}
 
-\begin{rSection}{Other Skills}
-    \textbf{Digital Media Production}: Adobe Premiere Pro/Rush, Audacity, Edits by Instagram\\
-    \textbf{Languages}: English, Cantonese, Mandarin Chinese, Japanese\\
-    \textbf{Sports}: Volleyball, Bouldering, Badminton, Pickleball, Table Tennis, Basketball, Triathlon
+\begin{rSection}{Hobbies}
+    \textbf{Sports}: Volleyball, Rock Climbing, Hiking, Badminton, Pickleball, Table Tennis, Triathlon, Basketball\\
+    \textbf{Digital Media Production}: Video Editing, Drumming
 \end{rSection}
 
 \end{document}
